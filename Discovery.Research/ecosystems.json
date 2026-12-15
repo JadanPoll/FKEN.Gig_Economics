@@ -1,0 +1,28 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Research",
+  "ecosystems": [
+    {
+      "id": "user-interviews",
+      "name": "User Interviews",
+      "url": "https://www.userinterviews.com/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "prolific",
+      "name": "Prolific",
+      "url": "https://www.prolific.com/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "stanford-behavioral-lab",
+      "name": "Stanford Behavioral Lab",
+      "url": "https://www.gsb.stanford.edu/faculty-research/behavioral-lab/participate-study",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}

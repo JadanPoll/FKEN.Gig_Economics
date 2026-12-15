@@ -1,0 +1,21 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Entrepreneurship",
+  "ecosystems": [
+    {
+      "id": "sba",
+      "name": "SBA",
+      "url": "https://www.sba.gov/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "america-s-seed-fund",
+      "name": "America's Seed Fund",
+      "url": "https://www.sbir.gov/",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}

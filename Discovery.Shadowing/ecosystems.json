@@ -1,0 +1,14 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Shadowing",
+  "ecosystems": [
+    {
+      "id": "manufacturing-day",
+      "name": "Manufacturing Day",
+      "url": "https://www.mfgday.com/",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}

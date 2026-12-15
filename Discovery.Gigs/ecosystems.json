@@ -1,0 +1,21 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Gigs",
+  "ecosystems": [
+    {
+      "id": "craigslist",
+      "name": "Craigslist",
+      "url": "https://sfbay.craigslist.org/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "upwork",
+      "name": "Upwork",
+      "url": "https://www.upwork.com/",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}

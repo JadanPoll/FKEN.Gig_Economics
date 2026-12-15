@@ -2,7 +2,7 @@
 
 A single-file, browser-based **opportunity navigator**: discover gigs, jobs, freelance work, and resale opportunities; compare what is actually known; and use a ChatGPT conversation as the portable record.
 
-**[Open the dashboard (GitHack)](https://raw.githack.com/JadanPoll/gig_economics/main/index.html)** · [Read `index.html`](index.html)
+**[Open the dashboard (GitHack)](https://raw.githack.com/JadanPoll/FKEN.Gig_Economics/main/index.html)** · [Read `index.html`](index.html)
 
 ## How to use it
 
@@ -39,3 +39,7 @@ Example **format only**, not an actual listing:
 GitHack serves static HTML; it does not bypass cross-origin restrictions or provide scheduled background collection. Sites may require their own accounts, and the user must comply with platform rules. The dashboard makes no network requests for imported listing data. Its working state is intentionally session-only; **a ChatGPT chat is a convenient exchange channel, not a transactional database**. Keep and re-import the latest complete snapshot to avoid losing or accidentally reverting work.
 
 This is an initial working prototype, not a claim that each marketplace's current search endpoint or access policy will remain stable.
+
+## Opportunity ecosystem research
+
+Explore [Research.md](Research.md) for the flattened `Discovery.*` and `Agency.*` namespaces, or [ecosystems.json](ecosystems.json) for the machine-readable navigation manifest. The source registries are research seeds, separate from the existing dashboard snapshot; they are not live listings.

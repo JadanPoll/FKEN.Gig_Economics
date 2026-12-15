@@ -1,0 +1,80 @@
+{
+  "schema": "gig_economics.ecosystem_index",
+  "version": 1,
+  "categories": [
+    {
+      "id": "Discovery.Research",
+      "title": "Compensated research participation",
+      "research": "Discovery.Research/Research.md",
+      "registry": "Discovery.Research/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Gigs",
+      "title": "Paid tasks and freelance work",
+      "research": "Discovery.Gigs/Research.md",
+      "registry": "Discovery.Gigs/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Training",
+      "title": "Training, credentials and apprenticeships",
+      "research": "Discovery.Training/Research.md",
+      "registry": "Discovery.Training/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Shadowing",
+      "title": "Professional exposure",
+      "research": "Discovery.Shadowing/Research.md",
+      "registry": "Discovery.Shadowing/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Volunteering",
+      "title": "Service and practical access",
+      "research": "Discovery.Volunteering/Research.md",
+      "registry": "Discovery.Volunteering/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Teaching",
+      "title": "Teaching and mentoring",
+      "research": "Discovery.Teaching/Research.md"
+    },
+    {
+      "id": "Discovery.Resources",
+      "title": "Resource access",
+      "research": "Discovery.Resources/Research.md",
+      "registry": "Discovery.Resources/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Competitions",
+      "title": "Competitions and challenges",
+      "research": "Discovery.Competitions/Research.md",
+      "registry": "Discovery.Competitions/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Entrepreneurship",
+      "title": "Entrepreneurial support",
+      "research": "Discovery.Entrepreneurship/Research.md",
+      "registry": "Discovery.Entrepreneurship/ecosystems.json"
+    },
+    {
+      "id": "Discovery.Communities",
+      "title": "Communities and professional relationships",
+      "research": "Discovery.Communities/Research.md",
+      "registry": "Discovery.Communities/ecosystems.json"
+    },
+    {
+      "id": "Agency.Automation",
+      "title": "Delegation and automation",
+      "research": "Agency.Automation/Research.md"
+    },
+    {
+      "id": "Agency.Outreach",
+      "title": "Opportunity construction",
+      "research": "Agency.Outreach/Research.md"
+    },
+    {
+      "id": "Agency.Simulation",
+      "title": "Experience reconstruction",
+      "research": "Agency.Simulation/Research.md"
+    }
+  ]
+}

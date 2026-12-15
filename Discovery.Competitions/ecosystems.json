@@ -1,0 +1,21 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Competitions",
+  "ecosystems": [
+    {
+      "id": "devpost",
+      "name": "Devpost",
+      "url": "https://devpost.com/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "challenge-gov",
+      "name": "Challenge.gov",
+      "url": "https://www.challenge.gov/",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}

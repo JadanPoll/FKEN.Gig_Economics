@@ -1,0 +1,21 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Volunteering",
+  "ecosystems": [
+    {
+      "id": "volunteermatch",
+      "name": "VolunteerMatch",
+      "url": "https://www.volunteermatch.org/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "humanmade",
+      "name": "Humanmade",
+      "url": "https://www.humanmade.org/",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}

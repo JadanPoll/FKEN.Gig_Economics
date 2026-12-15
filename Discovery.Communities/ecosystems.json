@@ -1,0 +1,21 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Communities",
+  "ecosystems": [
+    {
+      "id": "ieee",
+      "name": "IEEE",
+      "url": "https://www.ieee.org/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "meetup",
+      "name": "Meetup",
+      "url": "https://www.meetup.com/",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}

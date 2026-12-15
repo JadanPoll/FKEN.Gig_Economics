@@ -1,0 +1,21 @@
+{
+  "schema": "gig_economics.ecosystems",
+  "version": 1,
+  "category": "Discovery.Resources",
+  "ecosystems": [
+    {
+      "id": "sf-public-library",
+      "name": "SF Public Library",
+      "url": "https://sfpl.org/",
+      "status": "seed",
+      "verified_at": null
+    },
+    {
+      "id": "freecycle",
+      "name": "Freecycle",
+      "url": "https://www.freecycle.org/",
+      "status": "seed",
+      "verified_at": null
+    }
+  ]
+}
