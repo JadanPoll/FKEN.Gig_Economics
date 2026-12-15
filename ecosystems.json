@@ -5,76 +5,76 @@
     {
       "id": "Discovery.Research",
       "title": "Compensated research participation",
-      "research": "Discovery.Research/Research.md",
-      "registry": "Discovery.Research/ecosystems.json"
+      "research": "Discovery.Research_0/Research.md",
+      "registry": "Discovery.Research_0/ecosystems.json"
     },
     {
       "id": "Discovery.Gigs",
       "title": "Paid tasks and freelance work",
-      "research": "Discovery.Gigs/Research.md",
-      "registry": "Discovery.Gigs/ecosystems.json"
+      "research": "Discovery.Gigs_0/Research.md",
+      "registry": "Discovery.Gigs_0/ecosystems.json"
     },
     {
       "id": "Discovery.Training",
       "title": "Training, credentials and apprenticeships",
-      "research": "Discovery.Training/Research.md",
-      "registry": "Discovery.Training/ecosystems.json"
+      "research": "Discovery.Training_0/Research.md",
+      "registry": "Discovery.Training_0/ecosystems.json"
     },
     {
       "id": "Discovery.Shadowing",
       "title": "Professional exposure",
-      "research": "Discovery.Shadowing/Research.md",
-      "registry": "Discovery.Shadowing/ecosystems.json"
+      "research": "Discovery.Shadowing_0/Research.md",
+      "registry": "Discovery.Shadowing_0/ecosystems.json"
     },
     {
       "id": "Discovery.Volunteering",
       "title": "Service and practical access",
-      "research": "Discovery.Volunteering/Research.md",
-      "registry": "Discovery.Volunteering/ecosystems.json"
+      "research": "Discovery.Volunteering_0/Research.md",
+      "registry": "Discovery.Volunteering_0/ecosystems.json"
     },
     {
       "id": "Discovery.Teaching",
       "title": "Teaching and mentoring",
-      "research": "Discovery.Teaching/Research.md"
+      "research": "Discovery.Teaching_0/Research.md"
     },
     {
       "id": "Discovery.Resources",
       "title": "Resource access",
-      "research": "Discovery.Resources/Research.md",
-      "registry": "Discovery.Resources/ecosystems.json"
+      "research": "Discovery.Resources_0/Research.md",
+      "registry": "Discovery.Resources_0/ecosystems.json"
     },
     {
       "id": "Discovery.Competitions",
       "title": "Competitions and challenges",
-      "research": "Discovery.Competitions/Research.md",
-      "registry": "Discovery.Competitions/ecosystems.json"
+      "research": "Discovery.Competitions_0/Research.md",
+      "registry": "Discovery.Competitions_0/ecosystems.json"
     },
     {
       "id": "Discovery.Entrepreneurship",
       "title": "Entrepreneurial support",
-      "research": "Discovery.Entrepreneurship/Research.md",
-      "registry": "Discovery.Entrepreneurship/ecosystems.json"
+      "research": "Discovery.Entrepreneurship_0/Research.md",
+      "registry": "Discovery.Entrepreneurship_0/ecosystems.json"
     },
     {
       "id": "Discovery.Communities",
       "title": "Communities and professional relationships",
-      "research": "Discovery.Communities/Research.md",
-      "registry": "Discovery.Communities/ecosystems.json"
+      "research": "Discovery.Communities_0/Research.md",
+      "registry": "Discovery.Communities_0/ecosystems.json"
     },
     {
       "id": "Agency.Automation",
       "title": "Delegation and automation",
-      "research": "Agency.Automation/Research.md"
+      "research": "Agency.Automation_0/Research.md"
     },
     {
       "id": "Agency.Outreach",
       "title": "Opportunity construction",
-      "research": "Agency.Outreach/Research.md"
+      "research": "Agency.Outreach_0/Research.md"
     },
     {
       "id": "Agency.Simulation",
       "title": "Experience reconstruction",
-      "research": "Agency.Simulation/Research.md"
+      "research": "Agency.Simulation_0/Research.md"
     }
   ]
 }

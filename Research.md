@@ -8,19 +8,19 @@ Discovery maps where value originates; agency maps reusable mechanisms for captu
 
 | Category | Investigation |
 |---|---|
-| [Discovery.Research](Discovery.Research/Research.md) | Compensated research participation |
-| [Discovery.Gigs](Discovery.Gigs/Research.md) | Paid tasks and freelance work |
-| [Discovery.Training](Discovery.Training/Research.md) | Training, credentials and apprenticeships |
-| [Discovery.Shadowing](Discovery.Shadowing/Research.md) | Professional exposure |
-| [Discovery.Volunteering](Discovery.Volunteering/Research.md) | Service and practical access |
-| [Discovery.Teaching](Discovery.Teaching/Research.md) | Teaching and mentoring |
-| [Discovery.Resources](Discovery.Resources/Research.md) | Resource access |
-| [Discovery.Competitions](Discovery.Competitions/Research.md) | Competitions and challenges |
-| [Discovery.Entrepreneurship](Discovery.Entrepreneurship/Research.md) | Entrepreneurial support |
-| [Discovery.Communities](Discovery.Communities/Research.md) | Communities and professional relationships |
-| [Agency.Automation](Agency.Automation/Research.md) | Delegation and automation |
-| [Agency.Outreach](Agency.Outreach/Research.md) | Opportunity construction |
-| [Agency.Simulation](Agency.Simulation/Research.md) | Experience reconstruction |
+| [Discovery.Research](Discovery.Research_0/Research.md) | Compensated research participation |
+| [Discovery.Gigs](Discovery.Gigs_0/Research.md) | Paid tasks and freelance work |
+| [Discovery.Training](Discovery.Training_0/Research.md) | Training, credentials and apprenticeships |
+| [Discovery.Shadowing](Discovery.Shadowing_0/Research.md) | Professional exposure |
+| [Discovery.Volunteering](Discovery.Volunteering_0/Research.md) | Service and practical access |
+| [Discovery.Teaching](Discovery.Teaching_0/Research.md) | Teaching and mentoring |
+| [Discovery.Resources](Discovery.Resources_0/Research.md) | Resource access |
+| [Discovery.Competitions](Discovery.Competitions_0/Research.md) | Competitions and challenges |
+| [Discovery.Entrepreneurship](Discovery.Entrepreneurship_0/Research.md) | Entrepreneurial support |
+| [Discovery.Communities](Discovery.Communities_0/Research.md) | Communities and professional relationships |
+| [Agency.Automation](Agency.Automation_0/Research.md) | Delegation and automation |
+| [Agency.Outreach](Agency.Outreach_0/Research.md) | Opportunity construction |
+| [Agency.Simulation](Agency.Simulation_0/Research.md) | Experience reconstruction |
 
 ## Information model
 
@@ -35,3 +35,7 @@ Use stable source IDs, cross-category references rather than duplicate records, 
 Find a small set of paid studies, funded training and shadowing leads in San Francisco or remotely. Verify eligibility and dates, import concrete offers into the existing dashboard, pursue selected opportunities, and record actual outcomes. Compare discovery time, usable opportunities per hour, realized value and repeatability. Automate only recurring bottlenecks that this loop exposes.
 
 The existing snapshot v1 and static dashboard remain unchanged. No scheduled collection, applications or outreach are implied by this registry.
+
+## Content-count suffix
+
+Folder suffix `_N` counts substantive developed content pieces, excluding scaffolding, seed links and administrative registries. `_0` marks an investigation frontier, not an absence of purpose. Keep the present breadth as a map of collection targets; revise counts as actual content accumulates. Stable ecosystem category IDs omit the suffix.
