@@ -23,24 +23,24 @@ Two complementary questions organize the collection:
 
 | Area | Possibilities |
 |---|---|
-| [Research](Discovery.Research_0/Research.md) | Paid studies, laboratories, research participation |
-| [Gigs](Discovery.Gigs_0/Research.md) | Short-term work, freelance jobs, paid tasks |
-| [Training](Discovery.Training_0/Research.md) | Apprenticeships, courses, certifications, funded learning |
-| [Shadowing](Discovery.Shadowing_0/Research.md) | Observing professionals and learning how their work is done |
-| [Volunteering](Discovery.Volunteering_0/Research.md) | Contribution, hands-on experience, community involvement |
-| [Teaching](Discovery.Teaching_0/Research.md) | Tutoring, mentoring, sharing expertise |
-| [Resources](Discovery.Resources_0/Research.md) | Equipment, spaces, funding, materials, institutional access |
-| [Competitions](Discovery.Competitions_0/Research.md) | Challenges, hackathons, prizes, public demonstrations |
-| [Entrepreneurship](Discovery.Entrepreneurship_0/Research.md) | Incubators, grants, startup programs, business opportunities |
-| [Communities](Discovery.Communities_0/Research.md) | People, networks, gatherings, collaborative ecosystems |
+| [Research](Discovery.Research_2/Research.md) | Paid studies, laboratories, research participation |
+| [Gigs](Discovery.Gigs_1/Research.md) | Short-term work, freelance jobs, paid tasks |
+| [Training](Discovery.Training_1/Research.md) | Apprenticeships, courses, certifications, funded learning |
+| [Shadowing](Discovery.Shadowing_1/Research.md) | Observing professionals and learning how their work is done |
+| [Volunteering](Discovery.Volunteering_1/Research.md) | Contribution, hands-on experience, community involvement |
+| [Teaching](Discovery.Teaching_1/Research.md) | Tutoring, mentoring, sharing expertise |
+| [Resources](Discovery.Resources_2/Research.md) | Equipment, spaces, funding, materials, institutional access |
+| [Competitions](Discovery.Competitions_1/Research.md) | Challenges, hackathons, prizes, public demonstrations |
+| [Entrepreneurship](Discovery.Entrepreneurship_1/Research.md) | Incubators, grants, startup programs, business opportunities |
+| [Communities](Discovery.Communities_1/Research.md) | People, networks, gatherings, collaborative ecosystems |
 
 ### Agency — what can be done with that knowledge
 
 | Area | Possibilities |
 |---|---|
-| [Outreach](Agency.Outreach_0/Research.md) | Asking, proposing arrangements, creating opportunities |
-| [Automation](Agency.Automation_0/Research.md) | Making useful discovery and follow-through repeatable |
-| [Simulation](Agency.Simulation_0/Research.md) | Reconstructing experiences and practicing otherwise inaccessible situations |
+| [Outreach](Agency.Outreach_1/Research.md) | Asking, proposing arrangements, creating opportunities |
+| [Automation](Agency.Automation_1/Research.md) | Making useful discovery and follow-through repeatable |
+| [Simulation](Agency.Simulation_1/Research.md) | Reconstructing experiences and practicing otherwise inaccessible situations |
 
 ## What belongs here
 

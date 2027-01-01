@@ -8,19 +8,21 @@ Discovery maps where value originates; agency maps reusable mechanisms for captu
 
 | Category | Investigation |
 |---|---|
-| [Discovery.Research](Discovery.Research_0/Research.md) | Compensated research participation |
-| [Discovery.Gigs](Discovery.Gigs_0/Research.md) | Paid tasks and freelance work |
-| [Discovery.Training](Discovery.Training_0/Research.md) | Training, credentials and apprenticeships |
-| [Discovery.Shadowing](Discovery.Shadowing_0/Research.md) | Professional exposure |
-| [Discovery.Volunteering](Discovery.Volunteering_0/Research.md) | Service and practical access |
-| [Discovery.Teaching](Discovery.Teaching_0/Research.md) | Teaching and mentoring |
-| [Discovery.Resources](Discovery.Resources_0/Research.md) | Resource access |
-| [Discovery.Competitions](Discovery.Competitions_0/Research.md) | Competitions and challenges |
-| [Discovery.Entrepreneurship](Discovery.Entrepreneurship_0/Research.md) | Entrepreneurial support |
-| [Discovery.Communities](Discovery.Communities_0/Research.md) | Communities and professional relationships |
-| [Agency.Automation](Agency.Automation_0/Research.md) | Delegation and automation |
-| [Agency.Outreach](Agency.Outreach_0/Research.md) | Opportunity construction |
-| [Agency.Simulation](Agency.Simulation_0/Research.md) | Experience reconstruction |
+| [Discovery.Research](Discovery.Research_2/Research.md) | Compensated research participation |
+| [Discovery.Gigs](Discovery.Gigs_1/Research.md) | Paid tasks and freelance work |
+| [Discovery.Training](Discovery.Training_1/Research.md) | Training, credentials and apprenticeships |
+| [Discovery.Shadowing](Discovery.Shadowing_1/Research.md) | Professional exposure |
+| [Discovery.Volunteering](Discovery.Volunteering_1/Research.md) | Service and practical access |
+| [Discovery.Teaching](Discovery.Teaching_1/Research.md) | Teaching and mentoring |
+| [Discovery.Resources](Discovery.Resources_2/Research.md) | Resource access |
+| [Discovery.Competitions](Discovery.Competitions_1/Research.md) | Competitions and challenges |
+| [Discovery.Entrepreneurship](Discovery.Entrepreneurship_1/Research.md) | Entrepreneurial support |
+| [Discovery.Communities](Discovery.Communities_1/Research.md) | Communities and professional relationships |
+| [Agency.Automation](Agency.Automation_1/Research.md) | Delegation and automation |
+| [Agency.Outreach](Agency.Outreach_1/Research.md) | Opportunity construction |
+| [Agency.Simulation](Agency.Simulation_1/Research.md) | Experience reconstruction |
+
+The category pages link to dot-named, human-readable collections. These collections are the developed database; existing JSON registries remain seed records, not a comprehensive mirror.
 
 ## Information model
 
