@@ -3,7 +3,7 @@ Everytime I discover something, not from my own efforts and endeavors but it be 
 
 ## The thesis
 
-The world is full of opportunities that exist long before we happen to encounter them. A paid research study, a workshop, an apprenticeship, an open laboratory, a competition, a professional willing to share their work—each can change what someone is able to learn, earn, access, or attempt.
+The world is full of opportunities that exist long before we happen to encounter them. A paid research study, a workshop, an apprenticeship, an open laboratory, a competition, a professional willing to share their work—each no less capable of changing what someone learns, earns, accesses then attempts.
 
 But most of these possibilities are scattered across institutions, communities, websites, and personal networks. We tend to discover them through coincidence, proximity, or someone else's recommendation. **What we encounter is not a reliable measure of what is available.**
 
