@@ -1,5 +1,5 @@
 # Information Economy
-Everytime I discover something, not from my own efforts and endeavors but it be told to me, forced down my ears or overheard I take it I have made a grave and critical error in my personal efforts in knowing.possibilities, the known unknowns and the unknown unknowns. A consolidation of things before i happen to “hear it by ear”. After all, if I do learn something today, what’s my excuse for not learning it before? And why could i not have failed and gripped with cutting lessons earlier.
+Everytime I discover something, not from my own efforts and endeavors but it be told to me, forced down my ears or overheard I take it I have made a grave and critical error in my personal efforts in knowing.possibilities, the known unknowns and the unknown unknowns. A consolidation of things before i happen to “hear it by ear”. After all, if I do learn something today, what’s my excuse for not learning it before? And why could i not have failed and gripped with cutting lessons earlier. Reducing particularly consequential ignorance early.
 
 ## Project thesis
 
