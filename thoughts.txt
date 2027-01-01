@@ -16,3 +16,5 @@ could book a call with https://cal.com/colateral/free-discovery-audit this guy h
 
 listing of remote tech jobs
 las vegas CES, hackathon events
+
+opportunities to analyze and repair tech as well although i suppose that belongs in another repo
