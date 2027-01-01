@@ -3,7 +3,9 @@
 | Source | Opportunity | How to access / constraints |
 |---|---|---|
 | [Apprenticeship Finder](https://www.apprenticeship.gov/apprenticeship-job-finder) | Search U.S. apprenticeship openings by occupation and region. | Check employer, registered status, wage and eligibility individually. |
-| [Per Scholas NYC](https://www.perscholas.org/locations/new-york/) | Tuition-free technical cohorts, including IT, cybersecurity and software or cloud tracks. | Income and residency criteria, application and full-time commitment; training is not salaried. |
+| [MEDA Mission Techies](https://medasf.org/workforce-development/) | Free 14-week IT pre-apprenticeship; next cohort January 11, 2027. | Hybrid, Mission District; application and orientation. |
+| [MEDA Mission On-Ramp](https://medasf.org/workforce-development/) | Five weeks of IT, AI and project management; $300 completion stipend. | Next series January 14, 2027. |
 | [NPower Tech Fundamentals](https://www.npower.org/apply/tech-fundamentals/) | Tuition-free technical training and pathways toward IT certifications. | Check age, location and program rules; verify exam and equipment coverage. |
-| [NYC Workforce1](https://www.nyc.gov/employment/programs/workforce1) | Free job-search assistance, interview preparation, training referrals and specialized youth services. | Eligibility includes being 18+ and legally authorized to work in the U.S. |
+| [JVS TechSF](https://jvs.org/programs/techsf/) | No-cost technical training, certificates and employment support. | Bay Area residency and program eligibility. |
+| [Mission Hiring Hall](https://missionhiringhall.org/jobseekers/) | CityBuild construction pre-apprenticeship, security and other training. | Free services for SF residents. |
 | [LFX Mentorship](https://mentorship.linuxfoundation.org/docs/mentees) | Mentored work on real open-source projects, scoped to a project backlog. | Create profile, apply to specific programs; check eligibility, stipend and commitment. |
