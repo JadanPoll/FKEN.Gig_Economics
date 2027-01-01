@@ -1,7 +1,7 @@
 # Information Economy
 Everytime I discover something, not from my own efforts and endeavors but it be told to me, forced down my ears or overheard I take it I have made a grave and critical error in my personal efforts in knowing.possibilities, the known unknowns and the unknown unknowns. A consolidation of things before i happen to “hear it by ear”. 
 
-## The thesis
+## Project thesis
 
 The world is full of opportunities that exist long before we happen to encounter them. A paid research study, a workshop, an apprenticeship, an open laboratory, a competition, a professional willing to share their work—each no less capable of changing what someone learns, earns, accesses then attempts.
 
