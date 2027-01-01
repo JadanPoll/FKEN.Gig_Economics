@@ -1,5 +1,5 @@
 # Gig Economics
-
+Everytime I discover something, not from my own efforts and endeavors but it be told to me, forced down my ears or overheard I take it I have made a grave and critical error in my personal efforts in knowing.possibilities, the known unknowns and the unknown unknowns. A consolidation of things before i happen to “hear it by ear”. 
 A single-file, browser-based **opportunity navigator**: discover gigs, jobs, freelance work, and resale opportunities; compare what is actually known; and use a ChatGPT conversation as the portable record.
 
 **[Open the dashboard (GitHack)](https://raw.githack.com/JadanPoll/FKEN.Gig_Economics/main/index.html)** · [Read `index.html`](index.html)
