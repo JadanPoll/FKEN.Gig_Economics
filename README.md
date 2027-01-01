@@ -16,7 +16,8 @@ The information economy here covers paid work, not stopping there but endeavouri
 Two complementary questions organize the collection:
 
 - **Discovery:** Where might valuable opportunities be found?
-- **Agency:** What can be done to reach, create, combine, or multiply them? Multiplication is a very good word.
+- **Agency:** What can be done to reach, create, combine, or multiply them? Multiplication is a very good word. Considering, is this opportunity
+  a “convex point”, an element in a very exciting group or perhaps just an item in a much larger set. 
 
 ### Discovery — where opportunities originate
 
