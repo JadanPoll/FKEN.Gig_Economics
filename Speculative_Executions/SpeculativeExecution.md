@@ -29,3 +29,5 @@ This is of course a broader class of failings.
 | Access to a research institution | Laboratories, researchers and demonstrations of interest |
 | An unexpected day of free time | Meaningful excursions and experiences |
 | An unfortunate day of busywork | A multitude of project ideas ready for an agent to autonomously go of on, a harness and agent that essentially clones me when i was in free time mode |
+
+In short, maintain that opportunity and preparedness independently developable and it is a downright bad habit to wait for one before developing the other. Develop the ambitions in advance and then actively monitor for conditions that would enable them.
