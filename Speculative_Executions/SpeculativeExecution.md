@@ -28,5 +28,4 @@ This is of course a broader class of failings.
 | An unexpected grant | Developed project proposals |
 | Access to a research institution | Laboratories, researchers and demonstrations of interest |
 | An unexpected day of free time | Meaningful excursions and experiences |
-| An unfortunate day of busywork | A multitude of project ideas ready for an agent to autonomously go of on, a harness and 
-agent that essentially clones me when i was in free time mode |
+| An unfortunate day of busywork | A multitude of project ideas ready for an agent to autonomously go of on, a harness and agent that essentially clones me when i was in free time mode |
