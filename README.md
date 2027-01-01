@@ -1,4 +1,4 @@
-# Gig Economics
+# Information Economy
 Everytime I discover something, not from my own efforts and endeavors but it be told to me, forced down my ears or overheard I take it I have made a grave and critical error in my personal efforts in knowing.possibilities, the known unknowns and the unknown unknowns. A consolidation of things before i happen to “hear it by ear”. 
 
 
