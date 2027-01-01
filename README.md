@@ -42,6 +42,12 @@ Two complementary questions organize the collection:
 | [Automation](Agency.Automation_1/Research.md) | Making useful discovery and follow-through repeatable |
 | [Simulation](Agency.Simulation_1/Research.md) | Reconstructing experiences and practicing otherwise inaccessible situations |
 
+
+### Aside from discovery there is a more mysterious problem to address, how do you know about something when you don't even know to ask for it?
+
+Consider this provisional taxonomy  
+| Mechanism | What
+
 ## What belongs here
 
 Interesting opportunity ecosystems, unusually accessible paths into unfamiliar fields, sources of recurring opportunities, and concrete examples worth returning to. An entry need not be a currently open offer; understanding that a possibility *exists* is already useful.
