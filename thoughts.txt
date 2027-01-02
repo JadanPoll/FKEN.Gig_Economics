@@ -18,3 +18,4 @@ listing of remote tech jobs
 las vegas CES, hackathon events
 
 opportunities to analyze and repair tech as well although i suppose that belongs in another repo
+archived cpntent from fantastic schools like mine
